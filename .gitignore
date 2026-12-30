@@ -1,0 +1,17 @@
+# Compiled binaries & object files
+*.o
+*.exe
+test_crc
+test_utils
+test_emulator
+test_receiver
+sender
+emulator
+receiver
+
+# Generated logs, test files & plots
+logs/*.log
+plots/*.png
+*.tmp
+output.bin
+test_input.bin
