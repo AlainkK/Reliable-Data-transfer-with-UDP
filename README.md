@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # BLG 337E - Reliable Data Transfer over UDP (Project 1)
 
 A complete POSIX C implementation of a reliable, unidirectional file transfer protocol over UDP sockets (`127.0.0.1`), featuring a two-interface full-duplex network impairment emulator, custom IEEE 802.3 CRC-32 integrity verification, runtime-selectable ARQ protocols (**Stop-and-Wait**, **Go-Back-N**, and **Selective Repeat**), and **RFC 6298 + Karn's Algorithm** adaptive retransmission timers.
@@ -183,3 +184,7 @@ Outputs:
 - **Per-run event logs:** `logs/runs/<run_id>/{sender,emulator,receiver}.log`
 - **Raw data & metrics:** `logs/experiments_summary.json` and `logs/experiments_summary.md`
 - **Generated plots:** `plots/exp1_ideal_window.png`, `plots/exp2_packet_loss.png`, `plots/exp3_propagation_delay.png`, `plots/exp3_rtt_rto_*.png`, `plots/exp4_impairments.png`, `plots/exp5_seq_limits.png`
+=======
+# Reliable-Data-transfer-with-UDP
+This project basically adds new headers and checks to make reliable data transfer with UDP, using windowed control algorithms.
+>>>>>>> f09c80ece3db9969a7af6b88ca8f79c7d1108e66
